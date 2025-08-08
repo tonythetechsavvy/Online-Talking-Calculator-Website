@@ -32,7 +32,7 @@ It can listen to your math problem, solve it, and even **speak the result back**
 
 1. Download or clone this repo:
    ```bash
-   git clone https://github.com/TonyTheTechGuy/online-talking-calculator
+   git clone https://github.com/TonyTheTechSavvy/online-talking-calculator
    cd online-talking-calculator
 📚 Why I Made This
 Just a fun side project while learning web development and experimenting with voice + OCR tech.
@@ -47,7 +47,7 @@ Abdullah Ismail aka Tony The Tech Guy
 Self-taught coder, student, and tech enthusiast
 Location: Mastung, Balochistan
 Nationality: Considers himself American 
-Discord : @TonyTheTechGuy
+Discord : @TonyTheTechSavvy
 
 
 
